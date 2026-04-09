@@ -1,0 +1,8 @@
+<h2>Personal Information</h2>
+<p><b>Name:</b> AUNG THET XMUE</p>
+<p><b>ID:</b> EP140155109082429Y18</p>
+<p><b>Gender:</b> M</p>
+<p><b>DOB:</b> 1984-04-29</p>
+<p><b>Passport:</b> MF886553</p>
+<p><b>Country:</b> MMR</p>
+<p><b>Pass Type:</b> PLKS</p>
